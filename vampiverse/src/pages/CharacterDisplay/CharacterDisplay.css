@@ -1,0 +1,64 @@
+.character-display-container {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.character-display {
+  width: 40rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.character-display-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.character-display-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.character-display-image img {
+  max-width: 100%;
+  height: auto;
+}
+
+.good-relationship {
+  width: 20rem;
+  min-height: 30rem;
+  border: 1px solid lightgreen;
+  border-radius: 10px;
+  color: lightgreen;
+  font-weight: bold;
+  padding: 2rem;
+}
+
+.bad-relationship {
+  width: 20rem;
+  min-height: 30rem;
+  border: 1px solid lightcoral;
+  border-radius: 10px;
+  color: lightcoral;
+  padding: 2rem;
+}
+
+.relationship-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.back-button {
+  position: absolute;
+  top: 2rem;
+  left: 2rem;
+}

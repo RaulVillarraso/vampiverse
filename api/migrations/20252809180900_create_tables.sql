@@ -1,0 +1,15 @@
+CREATE TABLE characters (
+    id SERIAL PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE relationships (
+    id SERIAL PRIMARY KEY,
+    subject_character_id INTEGER NOT NULL REFERENCES characters(id),
+    object_character_id INTEGER NOT NULL REFERENCES characters(id),
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+
